@@ -1,4 +1,4 @@
-# Item Clumps Wiki
+﻿# Item Clumps Wiki
 
 Welcome to the official technical and gameplay documentation for **Item Clumps** (Instant Gratification Collection), engineered by **Dasik (Rifaditya)**.
 
@@ -12,8 +12,8 @@ Item Clumps is engineered across dedicated Minecraft release anchors. Select you
 
 | Minecraft Version | Release Era | Supported Build | Java Level | Loom Toolchain | Wiki Entry |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **Minecraft 26.2** | Modern Sovereign Era | `1.0.23+26.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.2 Wiki|26.2-Home]] |
-| **Minecraft 26.1.2** | Modern Sovereign Era | `1.0.4+26.1.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.1.2 Wiki|26.1.2-Home]] |
+| **Minecraft 26.2** | Modern Sovereign Era | `1.0.23+26.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.2 Wiki\|26.2-Home]] |
+| **Minecraft 26.1.2** | Modern Sovereign Era | `1.0.4+26.1.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.1.2 Wiki\|26.1.2-Home]] |
 
 ---
 
