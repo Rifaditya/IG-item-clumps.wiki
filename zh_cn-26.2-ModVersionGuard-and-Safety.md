@@ -59,7 +59,6 @@ Item Clumps 实现了双阶段类加载解析机制：
 源自 Minecraft 26.2 的 `ModVersionGuard.java`：
 
 ```java
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.item_clumps.util;
 
 public final class ModVersionGuard {

@@ -59,7 +59,6 @@ Item Clumps는 2단계의 안전한 클래스로더 조회를 구현합니다:
 Minecraft 26.2의 `ModVersionGuard.java` 출처:
 
 ```java
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.item_clumps.util;
 
 public final class ModVersionGuard {

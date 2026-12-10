@@ -59,7 +59,6 @@ Item Clumps utilise une résolution de chargeur de classes à deux niveaux :
 Depuis `ModVersionGuard.java` dans Minecraft 26.2 :
 
 ```java
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.item_clumps.util;
 
 public final class ModVersionGuard {

@@ -59,7 +59,6 @@ Item Clumps menerapkan resolusi classloader dua tahap yang aman:
 Dari `ModVersionGuard.java` di Minecraft 26.2:
 
 ```java
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.item_clumps.util;
 
 public final class ModVersionGuard {

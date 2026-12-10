@@ -59,7 +59,6 @@ Item Clumps は2段階の安全なクラスローダー解決を実装してい�
 Minecraft 26.2 の `ModVersionGuard.java` より:
 
 ```java
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.item_clumps.util;
 
 public final class ModVersionGuard {
