@@ -59,4 +59,4 @@ Item Clumps 属于**即时满足 (Instant Gratification, IG)** 设计轨道。�
 * [[MC 26.1.2 文档中心|zh_cn-26.1.2-Home]]
 * [CurseForge 平台发布页](https://curseforge.com/minecraft/mc-mods/item-clumps)
 * [Modrinth 平台发布页](https://modrinth.com/mod/item-clumps)
-* [GitHub 开源仓库](https://github.com/Rifaditya/IG-item-clumps)
+* [GitHub 源码仓库](https://github.com/Rifaditya/IG-item-clumps)
